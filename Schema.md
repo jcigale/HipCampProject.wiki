@@ -23,7 +23,7 @@
 |`photos`|array|not null|
 |`spot_type`|string|not null|
 |`details`|hash|not null|
-|`activities`|array||
+|`activities`|array|optional|
 |`host_id`|integer|not null, foreign_key, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
