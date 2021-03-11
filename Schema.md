@@ -15,7 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Spots
+## `Spots`
 |Column Name|Data Type|Details|
 |---|---|---|
 |`id`|integer|not null, primary_key|
@@ -31,7 +31,7 @@
 * `host_id` references `users`
 * index on `host_id`
 
-## Reviews
+## `Reviews`
 |Column Name|Data Type|Details|
 |---|---|---|
 |`id`|integer|not null, primary_key|
@@ -46,3 +46,18 @@
 * `author_id` references `users`
 * `spot_id` references `spots`
 * index on `author_id` and `spot_id`
+
+## `Bookings`
+|Column Name|Data Type|Details|
+|---|---|---|
+|`id`|integer|not null, primary_key|
+|`start_date`|date|not null|
+|`end_date`|date|not null|
+|`user_id`|integer|not null, foreign_key, indexed|
+|`spot_id`|integer|not null, foreign_key, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+* `user_id` references `users`
+* `spot_id` references `spots`
+* index on `user_id` and `spot_id`
