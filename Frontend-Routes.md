@@ -5,7 +5,7 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/near_me`
+* `/spots`
   * `SpotsIndex`
     * `SpotsIndexItem`
 
