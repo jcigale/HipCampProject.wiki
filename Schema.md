@@ -7,6 +7,8 @@
 |`first_name`|string|not null|
 |`last_name`|string|not null|
 |`email`|string|not null, unique, indexed|
+|`zipcode`|integer|not null|
+|`bookings`|array|optional|
 |`password_digest`|string|not null|
 |`session_token`|string|not null, unique, indexed|
 |`created_at`|datetime|not null|
@@ -20,6 +22,8 @@
 |---|---|---|
 |`id`|integer|not null, primary_key|
 |`description`|text|not null|
+|`longitude`|string|not null, indexed|
+|`latitude`|string|not null, indexed|
 |`photos`|array|not null|
 |`spot_type`|string|not null|
 |`details`|hash|not null|
@@ -29,7 +33,7 @@
 |`updated_at`|datetime|not null|
 
 * `host_id` references `users`
-* index on `host_id`
+* index on `host_id` and `location`
 
 ## `Reviews`
 |Column Name|Data Type|Details|
