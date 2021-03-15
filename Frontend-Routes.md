@@ -6,6 +6,7 @@
 * `/signup`
   * `SessionForm`
 * `/user-profile`
+  * `UserIndexItem`
   * `UsersBookings`
 * `/spots`
   * `SpotsIndex`
